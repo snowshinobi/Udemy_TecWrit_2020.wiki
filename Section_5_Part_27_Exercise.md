@@ -11,8 +11,9 @@ These instructions will help you create a new project inside your Github reposit
 1. Log into your Github account. 
 2. Select the repository in which you wish to create this new project. [image?]
 3. Select the "Projects" located at the top right of the page. [image]
-4. 
+4. Click the green "New Project" button.
 
 ## Result
+Congratulations, you have created a new Github project. Go forth and fill it with whatever dastardly creations you desire, you fiend. 
 
 ## Example
