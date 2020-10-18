@@ -33,7 +33,7 @@ Unsupported: aiff, aif, aic, au, and
 | Accepted  | Unaccepted |
 | ----------  | -------- |
 | Some data | Some more data      |
-| data      | Some long data here |
+| data      | Some data here |
 
 
 | Accepted | ba | ba | ba |
