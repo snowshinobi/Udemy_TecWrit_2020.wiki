@@ -24,9 +24,7 @@ uhhh 5 steps ok
 
 
 # References:
-## Ba
-I WANT A TABLE HERE FOR SUPPORTED/UNSUPPORTED FORMATS
-
+## Supported and Unsupported File Formats 
 Supported: aac, flac, mp1, mp2, mp3, mpg, mpeg, mp4, oga, ogg, opus, ogv, wav, wave, webm, and videos that use these encodings.
 Unsupported: aiff, aif, aic, au, and
 
