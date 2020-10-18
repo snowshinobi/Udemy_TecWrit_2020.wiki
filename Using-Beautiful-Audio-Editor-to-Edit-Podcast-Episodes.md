@@ -28,9 +28,9 @@ uhhh 5 steps ok
 Supported: aac, flac, mp1, mp2, mp3, mpg, mpeg, mp4, oga, ogg, opus, ogv, wav, wave, webm, and videos that use these encodings.
 Unsupported: aiff, aif, aic, au, and
 
-| Accepted | Unaccepted | Ba ba | Ba ba |
-| -------- | ---------- | ----- | ----- |
-| aac      | aiff       | ba    | ba    |
+| Accepted | Unaccepted | Ba ba | Ba ba | Ba ba | Ba ba | Ba ba | Ba ba | Ba ba | Ba ba | Ba ba | Ba ba |
+| -------- | ---------- | ----- | ----- | ----- | ----- | ----- | ----- | ----- | ----- | ----- | ----- |
+| Unaccepted | aiff       | ba    | ba    | ba    | ba    | ba    | ba    | ba    | ba    | ba    | ba    |
 | flac     | aif        |
 | mp1      | aic        |
 | mp2      | au         |
@@ -42,7 +42,7 @@ Unsupported: aiff, aif, aic, au, and
 | data      | Some data here |
 
 
-
+| Command | Description |
 | --- | --- |
 | git status | List all new or modified files |
 | git diff | Show file differences that haven't been staged |
