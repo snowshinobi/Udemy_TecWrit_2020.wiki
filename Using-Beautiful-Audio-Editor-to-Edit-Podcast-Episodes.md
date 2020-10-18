@@ -28,18 +28,12 @@ uhhh 5 steps ok
 Supported: aac, flac, mp1, mp2, mp3, mpg, mpeg, mp4, oga, ogg, opus, ogv, wav, wave, webm, and videos that use these encodings.
 Unsupported: aiff, aif, aic, au, and
 
-| Accepted | Unaccepted | Ba ba | Ba ba | Ba ba | Ba ba | Ba ba | Ba ba | Ba ba | Ba ba | Ba ba | Ba ba |
-| -------- | ---------- | ----- | ----- | ----- | ----- | ----- | ----- | ----- | ----- | ----- | ----- |
-| Unaccepted | aiff       | ba    | ba    | ba    | ba    | ba    | ba    | ba    | ba    | ba    | ba    |
-| flac     | aif        |
-| mp1      | aic        |
-| mp2      | au         |
-| mp3      | and        |
-| data      |           |
-| Some data |           |
-| data      | Some data here |
-| Some data | Some more data      |
-| data      | Some data here |
+| Accepted   | Ba    | Ba ba | Ba ba | Ba ba | Ba ba | Ba ba | Ba ba | Ba ba | Ba ba | Ba ba | Ba ba |
+| --------   | ---- | ---- | ---- | ---- | ---- | ---- | ---- | ---- | ---- | ---- | ---- |
+| Accepted   | acc  | flac | mp1  | mp2  | mp3  | mpg  | mpeg | mp4  | oga  | ogg  | ba   |
+| Unaccepted | aiff | aif  | aic  | au   | and  |       |       |       |       | 
+
+| Some data here |
 
 
 | Command | Description |
