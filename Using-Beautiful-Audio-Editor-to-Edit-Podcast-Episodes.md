@@ -29,3 +29,8 @@ I WANT A TABLE HERE FOR SUPPORTED/UNSUPPORTED FORMATS
 
 Supported: aac, flac, mp1, mp2, mp3, mpg, mpeg, mp4, oga, ogg, opus, ogv, wav, wave, webm, and videos that use these encodings.
 Unsupported: aiff, aif, aic, au, and
+
+| Accepted  | Unaccepted |
+| --------  | ---------- |
+| Some data | Some more data      |
+| data      | Some long data here |
