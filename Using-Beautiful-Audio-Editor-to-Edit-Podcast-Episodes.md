@@ -6,7 +6,7 @@ This Chrome Extension allows users to import audio files, like music and raw pod
 Consider creating a transcript of your audio file before beginning the editing stage. This helps one identify where sound effects and sensors should be placed. Transcripts also make your content accessible to listeners who are deaf or hard of hearing, listeners with audio processing issues, etc. 
 
 #Tasks:
-## Importing your raw episode file and additional sound effects into BAE.
+ Importing your raw episode file and additional sound effects into BAE.
 1. Download the audio file you wish to edit onto your laptop if it is currently stored elsewhere, such as on a cell phone.
 2. Make sure the audio file you wish to edit is in a format BAE accepts. See the TITLE table for accepted and unaccepted formats.
 ## Ba
