@@ -34,13 +34,13 @@ Unsupported: aiff, aif, aic, au, and
 | ----------  | -------- |
 | Some data | Some more data      |
 | data      | Some data here |
+| Some data | Some more data      |
+| data      | Some data here |
+| Some data | Some more data      |
+| data      | Some data here |
+| Some data | Some more data      |
+| data      | Some data here |
+| Some data | Some more data      |
+| data      | Some data here |
 
 
-| Accepted | ba | ba | ba |
-| -------- |
-| Unaccepted | ba | ba | ba| 
-| -------- |
-
-
-| Default Header | Left Align | Right Align | Center Align |
-| -------------- | :--------- | ----------: | :----------: |
