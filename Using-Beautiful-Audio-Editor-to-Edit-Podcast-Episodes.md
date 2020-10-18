@@ -28,8 +28,8 @@ uhhh 5 steps ok
 Supported: aac, flac, mp1, mp2, mp3, mpg, mpeg, mp4, oga, ogg, opus, ogv, wav, wave, webm, and videos that use these encodings.
 Unsupported: aiff, aif, aic, au, and
 
-| Accepted | Unaccepted |
-| -------- | ---------- |
+| Accepted | Unaccepted | Ba ba | Ba ba |
+| -------- | ---------- | ba    | ba    |
 | aac      | aiff       |
 | flac     | aif        |
 | mp1      | aic        |
