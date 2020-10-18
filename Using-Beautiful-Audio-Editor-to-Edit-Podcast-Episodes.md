@@ -34,3 +34,9 @@ Unsupported: aiff, aif, aic, au, and
 | ----------  | -------- |
 | Some data | Some more data      |
 | data      | Some long data here |
+
+
+| Accepted  | Unaccepted | This is a long header |
+| --- | --- | --- |
+| Some data | Some more data | data | 
+| data | Some long data here | more data | 
