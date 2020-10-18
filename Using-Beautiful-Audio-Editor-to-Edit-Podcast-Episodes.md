@@ -40,3 +40,7 @@ Unsupported: aiff, aif, aic, au, and
 | -------- |
 | Unaccepted | ba | ba | ba| 
 | -------- |
+
+
+| Default Header | Left Align | Right Align | Center Align |
+| -------------- | :--------- | ----------: | :----------: |
