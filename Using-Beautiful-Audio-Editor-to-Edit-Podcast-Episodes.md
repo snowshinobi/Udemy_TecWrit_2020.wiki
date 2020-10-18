@@ -32,9 +32,9 @@ Unsupported: aiff, aif, aic, au, and
 
 | Accepted  | Unaccepted |
 | ----------  | -------- |
-| Some data | Some more data      |
+| Some data | Some more data |
 | data      | Some data here |
-| Some data | Some more data      |
+| Some data | Some more data |
 | data      | Some data here |
 | Some data | Some more data      |
 | data      | Some data here |
