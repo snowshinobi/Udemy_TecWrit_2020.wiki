@@ -32,19 +32,10 @@ Unsupported: aiff, aif, aic, au, and
 | --------   | ----         | ---- | ---- | ---- | ---- | ---- |
 | acc   | acc  | flac | mp1  | mp2  | mp3  | mpg  | mpeg | mp4  | oga  | ogg  | opus | ogv  | wav  | webm |
 | flac | aiff | aif  | aic  | au   | and  |      |      |      |      |      |      |      |      |      |
-|      |
-|      |
-|      |
-|      |
-|      |
-|      |
-|      |
-|      |
-|      |
 
 
 
-| Command | Description |
+| Accepted | Description |
 | --- | --- |
 | git status | List all new or modified files |
 | git diff | Show file differences that haven't been staged |
