@@ -29,8 +29,8 @@ Supported: aac, flac, mp1, mp2, mp3, mpg, mpeg, mp4, oga, ogg, opus, ogv, wav, w
 Unsupported: aiff, aif, aic, au, and
 
 | Accepted | Unaccepted | Ba ba | Ba ba |
-| -------- | ---------- | ba    | ba    |
-| aac      | aiff       |
+| -------- | ---------- | ----- | ----- |
+| aac      | aiff       | ba    | ba    |
 | flac     | aif        |
 | mp1      | aic        |
 | mp2      | au         |
