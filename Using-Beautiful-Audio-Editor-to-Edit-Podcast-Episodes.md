@@ -37,8 +37,8 @@ Unsupported: aiff, aif, aic, au, and
 | mp1      | aic        |
 | mp2      | au         |
 | mp3      | and        |
-| data      | Some data here |
-| Some data | Some more data      |
+| data      |           |
+| Some data |           |
 | data      | Some data here |
 | Some data | Some more data      |
 | data      | Some data here |
