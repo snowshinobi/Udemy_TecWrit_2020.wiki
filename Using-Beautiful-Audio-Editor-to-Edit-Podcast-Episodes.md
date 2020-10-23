@@ -1,14 +1,15 @@
-## Concept: What is Beautiful Audio Editor (BAE)?
+# Concept: What is Beautiful Audio Editor (BAE)?
 This Chrome Extension allows users to import audio files, like music and raw podcast recordings, and edit them in-browser. While BAE lacks the fine-tuned capabilities of a program like Audacity, it does not take up any hard drive space on your device. This makes BAE ideal for users with simple projects and limited storage.  
 
-## Prerequisites:
+# Prerequisites:
 Consider typing a transcript of your audio file before beginning the editing stage. This helps one identify where sound effects and sensors should be placed. Transcripts also make your content accessible to listeners who are deaf or hard of hearing, listeners with audio processing issues, etc. 
 
-## Task 1: Prepare files for BAE. Importing your raw episode file and additional sound effects into BAE.
+# Tasks
+#1: Prepare files for BAE. Importing your raw episode file and additional sound effects into BAE.
 1. Download the raw episode file and additional audio such as sound effects to your laptop if they are stored elsewhere (on a cell phone, etc).
 2. Check that your file formats are compatible with BAE. See the TITLE table for accepted and unaccepted formats.
 
-##Task 2: Edit your episode with BAE.
+#2: Edit your episode with BAE.
 1. Open BAE by typing beautifulaudioeditor.appspot.com into the search bar. Select the "Demo" button to access the desktop editing page. 
 2. Upload your raw episode file by selecting "Import local sound file" in the File dropdown menu. 
 ## Task 3: 
