@@ -18,19 +18,19 @@ Consider typing a transcript of your audio file before beginning the editing sta
 # Duplication
 To duplicate audio for use in multiple locations in your episode, click the grey button that shows a horizontal stack of cards. This is Duplicate Section mode. Click on the audio you wish to duplicate; each click produces one copy of that file. 
 
-# Splitting
+### Splitting
 To split a larger audio file into smaller pieces, click the grey button that shows two rectangles separated by a dashed line. This is Split Selection mode. Use the plus-sign-shaped cursor to make precise cuts. 
 
-# Deletion
+### Deletion
 To delete a piece of audio, click the grey button that shows a black "X" inside of a square. This is Remove Selection mode. Click on the audio you wish to delete. 
 
-# Adjusting Volume
+### Adjusting Volume
 There is a dark grey bar with a green line running through the middle of it beneath every audio track in BAE. Click and drag this green line upwards to increase the volume of that portion of the track; click and drag downwards to decrease the volume.
 
 Clicking multiple times along this green line will create anchor points that allow you to increase or decrease 
 
 
-# Undoing Changes
+### Undoing Changes
 Undo your previous action using the keyboard shortcut To undo your previous action, 
 
 ## Applying censors to episode audio
