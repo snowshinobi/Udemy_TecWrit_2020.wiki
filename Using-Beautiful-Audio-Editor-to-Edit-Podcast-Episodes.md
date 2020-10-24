@@ -5,16 +5,42 @@ This Chrome Extension allows users to import audio files, like music and raw pod
 Consider typing a transcript of your audio file before beginning the editing stage. This helps one identify where sound effects and sensors should be placed. Transcripts also make your content accessible to listeners who are deaf or hard of hearing, listeners with audio processing issues, etc. 
 
 # Tasks
-## Prepare files for BAE.
+## Preparing files for BAE
 1. Download the raw episode file and additional audio such as sound effects to your laptop if they are stored elsewhere (on a cell phone, etc).
 2. Check that your file formats are compatible with BAE. See the TITLE table for accepted and unaccepted formats.
 
-## Edit your episode with BAE.
+## Importing files into BAE
 1. Open BAE by typing beautifulaudioeditor.appspot.com into the search bar. Select the "Demo" button to access the desktop editing page. 
-2. Upload your raw episode file by clicking "File"  selecting "Import local sound file" in the File dropdown menu. 
-3. 
+2. Upload your raw episode file by clicking "Import" in the left-hand column. This will open a white box that allows you to choose one file to upload. Click "Import audio" to create a new track in BAE.
+3. Repeat the previous step for each file you will be using for your episode. 
 
-## Task 3: 
+## Altering audio in BAE: Duplication, Splitting, Adjusting Volume, and Undoing Changes
+# Duplication
+To duplicate audio for use in multiple locations in your episode, click the grey button that shows a horizontal stack of cards. This is Duplicate Section mode. Click on the audio you wish to duplicate; each click produces one copy of that file. 
+
+# Splitting
+To split a larger audio file into smaller pieces, click the grey button that shows two rectangles separated by a dashed line. This is Split Selection mode. Use the plus-sign-shaped cursor to make precise cuts. 
+
+# Deletion
+To delete a piece of audio, click the grey button that shows a black "X" inside of a square. This is Remove Selection mode. Click on the audio you wish to delete. 
+
+# Adjusting Volume
+There is a dark grey bar with a green line running through the middle of it beneath every audio track in BAE. Click and drag this green line upwards to increase the volume of that portion of the track; click and drag downwards to decrease the volume.
+
+Clicking multiple times along this green line will create anchor points that allow you to increase or decrease 
+
+
+# Undoing Changes
+Undo your previous action using the keyboard shortcut To undo your previous action, 
+
+## Applying censors to episode audio
+1. Locate the word(s) or phrase(s) you wish to replace by clicking through the grey bar showing timestamps above your episode audio track. Referring back to your transcript will expedite this process. 
+2. Drag your censor sound effect along its track until it sits below the location you identified in the previous step. 
+
+## Duplicating sound effect tracks in BAE
+1. 
+
+ until sits below the appropriate matches until it lines up with the
 
 ## Task 4: 
 ba ba ba ba
