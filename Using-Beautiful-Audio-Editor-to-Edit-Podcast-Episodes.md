@@ -15,7 +15,7 @@ Consider typing a transcript of your audio file before beginning the editing sta
 3. Repeat the previous step for each file you will be using for your episode. 
 
 ## Altering audio in BAE: Duplication, Splitting, Adjusting Volume, and Undoing Changes
-# Duplication
+### Duplication
 To duplicate audio for use in multiple locations in your episode, click the grey button that shows a horizontal stack of cards. This is Duplicate Section mode. Click on the audio you wish to duplicate; each click produces one copy of that file. 
 
 ### Splitting
