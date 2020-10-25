@@ -49,31 +49,21 @@ You now have an edited podcast episode ready to be published on your platform of
 
 ## References
 ## Supported and Unsupported File Formats 
-Supported: aac, flac, mp1, mp2, mp3, mpg, mpeg, mp4, oga, ogg, opus, ogv, wav, wave, webm, and videos that use these encodings.
-Unsupported: aiff, aif, aic, au, and
-
-| Accepted   | Unaccepted   | Ba   | Ba   | Ba   | Ba   | Ba   | Ba   | Ba   | Ba   | Ba   
-| --------   | ----         | ---- | ---- | ---- | ---- | ---- |
-| acc   | acc  | flac | mp1  | mp2  | mp3  | mpg  | mpeg | mp4  | oga  | ogg  | opus | ogv  | wav  | webm |
-| flac | aiff | aif  | aic  | au   | and  |      |      |      |      |      |      |      |      |      |
-
-
-
-| Accepted | Description |
-| -------- | ----------- |
-| acc      | aiff        |
-| flac     | aif         |
-| mp1      | aic         |
-| mp2      | au          |
-| mp3      | and         |
-| mpg      |             |
-| mpeg     |             |
-| mp4      |             |
-| oga      |             |
-| ogg      |             |
-| opus     |             |
-| ogv      |             |
-| wav      |             |
-| wave     |             |
-| webm     |             |
+| Accepted | Unaccepted |
+| -------- | ---------- |
+| acc      | aiff       |
+| flac     | aif        |
+| mp1      | aic        |
+| mp2      | au         |
+| mp3      | and        |
+| mpg      |            |
+| mpeg     |            |
+| mp4      |            |
+| oga      |            |
+| ogg      |            |
+| opus     |            |
+| ogv      |            |
+| wav      |            |
+| wave     |            |
+| webm     |            |
 
