@@ -62,22 +62,18 @@ Unsupported: aiff, aif, aic, au, and
 | Accepted | Description |
 | -------- | ----------- |
 | acc      | aiff        |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
+| flac     | aif         |
+| mp1      | aic         |
+| mp2      | au          |
+| mp3      | and         |
+| mpg      |             |
+| mpeg     |             |
+| mp4      |             |
+| oga      |             |
+| ogg      |             |
+| opus     |             |
+| ogv      |             |
+| wav      |             |
+| wave     |             |
+| webm     |             |
 
