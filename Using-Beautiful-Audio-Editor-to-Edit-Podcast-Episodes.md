@@ -29,9 +29,8 @@ There is a dark grey bar with a green line running through the middle of it bene
 
 Clicking multiple times along this green line will create anchor points that allow you to increase or decrease 
 
-
 ### Undoing Changes
-Undo your previous action using the keyboard shortcut To undo your previous action, 
+Undo your previous action using the undo keyboard shortcut (Command+Z or Control+Z).
 
 ## Applying censors to episode audio
 1. Locate the word(s) or phrase(s) you wish to replace by clicking through the grey bar showing timestamps above your episode audio track. Referring back to your transcript will expedite this process. 
