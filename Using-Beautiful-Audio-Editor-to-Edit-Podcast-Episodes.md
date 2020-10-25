@@ -6,7 +6,7 @@ Consider typing a transcript of your audio file before beginning the editing sta
 
 # Tasks
 ## Preparing files for BAE
-1. Download the raw episode file and additional audio such as sound effects to your laptop if they are stored elsewhere (on a cell phone, etc).
+1. Download the raw episode file and additional audio (censors, other sound effects) to your laptop if they are stored elsewhere (on a cell phone, etc).
 2. Check that your file formats are compatible with BAE. See the TITLE table for accepted and unaccepted formats.
 
 ## Importing files into BAE
@@ -27,32 +27,24 @@ To delete a piece of audio, click the grey button that shows a black "X" inside 
 ### Adjusting Volume
 There is a dark grey bar with a green line running through the middle of it beneath every audio track in BAE. Click and drag this green line upwards to increase the volume of that portion of the track; click and drag downwards to decrease the volume.
 
-Clicking multiple times along this green line will create anchor points that allow you to increase or decrease 
+Clicking multiple times along this green line will create anchor points that allow you to increase or decrease the volume of specific locations in your episode file and other audio elements.
 
 ### Undoing Changes
 Undo your previous action using the undo keyboard shortcut (Command+Z or Control+Z).
 
-## Applying censors to episode audio
-1. Locate the word(s) or phrase(s) you wish to replace by clicking through the grey bar showing timestamps above your episode audio track. Referring back to your transcript will expedite this process. 
+## Applying censors and sound effects to episode audio
+1. Locate the word(s) or phrase(s) you want to censor or add a sound effect to by clicking through the grey bar showing timestamps below the row of grey alteration buttons. Referring back to your transcript will expedite this process. 
 2. Drag your censor sound effect along its track until it sits below the location you identified in the previous step. 
 
-## Duplicating sound effect tracks in BAE
-1. 
+## Exporting your finished episode out of BAE 
+1. Play the entire episode from beginning to end to ensure all audio elements are applied as desired. 
+2. Title your finished episode file by entering a new name in the black bar at the top of the page where BAE has set up a default name: "New Project. TODO: Make a beautiful sound."
+[ IMAGE ]
+3. BAE offers two formats for your finished episode file: .wav and .mp3. Each has their own grey button located below the black title bar. Click either button to download your finished episode to your laptop. 
+[ IMAGE ]
 
- until sits below the appropriate matches until it lines up with the
-
-## Task 4: 
-ba ba ba ba
-## Task 5:
-ba ba ba ba
-
-
-uhhh 5 steps ok 
-1. import all audio (main file + additional sounds -- do each individually, can have multiple tracks open at once)
-2. 
 ##Results:
-You now have ....
-
+You now have an edited podcast episode ready to be published on your platform of choice. 
 
 ## References:
 ## Supported and Unsupported File Formats 
