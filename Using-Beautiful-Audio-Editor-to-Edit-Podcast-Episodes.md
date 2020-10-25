@@ -47,7 +47,7 @@ Undo your previous action using the undo keyboard shortcut (Command+Z or Control
 ##Results:
 You now have an edited podcast episode ready to be published on your platform of choice. 
 
-## References:
+## References
 ## Supported and Unsupported File Formats 
 Supported: aac, flac, mp1, mp2, mp3, mpg, mpeg, mp4, oga, ogg, opus, ogv, wav, wave, webm, and videos that use these encodings.
 Unsupported: aiff, aif, aic, au, and
@@ -60,7 +60,24 @@ Unsupported: aiff, aif, aic, au, and
 
 
 | Accepted | Description |
-| --- | --- |
-| git status | List all new or modified files |
-| git diff | Show file differences that haven't been staged |
+| -------- | ----------- |
+| acc      | aiff        |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
 
