@@ -47,7 +47,7 @@ Undo your previous action using the undo keyboard shortcut (Command+Z or Control
 ##Results:
 You now have an edited podcast episode ready to be published on your platform of choice. 
 
-## References
+# References
 ## Supported and Unsupported File Formats 
 | Accepted | Unaccepted |
 | -------- | ---------- |
