@@ -44,7 +44,7 @@ Undo your previous action using the undo keyboard shortcut (Command+Z or Control
 3. BAE offers two formats for your finished episode file: .wav and .mp3. Each has their own grey button located below the black title bar. Click either button to download your finished episode to your laptop. 
 [ IMAGE ]
 
-##Results:
+# Results:
 You now have an edited podcast episode ready to be published on your platform of choice. 
 
 # References
