@@ -16,6 +16,7 @@ Consider typing a transcript of your audio file before beginning the editing sta
 3. Repeat the previous step for each file you will be using for your episode. 
 
 ## Altering audio in BAE: Duplication, Splitting, Adjusting Volume, and Undoing Changes
+
 ### Duplication
 To duplicate audio for use in multiple locations in your episode, click the grey button that shows a horizontal stack of cards. This is Duplicate Section mode. Click on the audio you wish to duplicate; each click produces one copy of that file. 
 
@@ -31,7 +32,7 @@ There is a dark grey bar with a green line running through the middle of it bene
 Clicking multiple times along this green line will create anchor points that allow you to increase or decrease the volume of specific locations in your episode file and other audio elements.
 
 ### Undoing Changes
-Undo your previous action using the undo keyboard shortcut (Command+Z or Control+Z).
+To undo your previous action, click the grey button showing a black arrow pointing countr-clockwise or use the Command+Z or Control+Z keyboard shortcut. 
 
 ## Applying censors and sound effects to episode audio
 1. Locate the word(s) or phrase(s) you want to censor or add a sound effect to by clicking through the grey bar showing timestamps below the row of grey alteration buttons. Referring back to your transcript will expedite this process. 
@@ -40,14 +41,14 @@ Undo your previous action using the undo keyboard shortcut (Command+Z or Control
 ## Exporting your finished episode out of BAE 
 1. Play the entire episode from beginning to end to ensure all audio elements are applied as desired. 
 2. Title your finished episode file by entering a new name in the black bar at the top of the page where BAE has set up a default name: "New Project. TODO: Make a beautiful sound."
-[ IMAGE ]
 3. BAE offers two formats for your finished episode file: .wav and .mp3. Each has their own grey button located below the black title bar. Click either button to download your finished episode to your laptop. 
-[ IMAGE ]
 
 # Results:
 You now have an edited podcast episode ready to be published on your platform of choice. 
 
 # References
+## Title
+![Haha](https://64.media.tumblr.com/32ef1ed1d91bc9958c61dcc3df7baedc/2fb8dc83c259237d-74/s2048x3072/62c5bf141104f90e01bf11944fec437a38c8e58a.png)
 ## Supported and Unsupported File Formats 
 | Accepted | Unaccepted |
 | -------- | ---------- |
