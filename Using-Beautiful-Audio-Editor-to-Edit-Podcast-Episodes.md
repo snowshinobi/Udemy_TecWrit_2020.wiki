@@ -58,7 +58,7 @@ You now have an edited podcast episode ready to be published on your platform of
 
 # References
 ## The Anatomy of BAE 
-![](https://64.media.tumblr.com/3b8ec94dca5a70ed270d0aff2831d263/f6f010943c136718-13/s1280x1920/5fb859c09227604156a006975e9c5e275015763e.png)
+![](https://github.com/snowshinobi/Udemy_TecWrit_2020/blob/orphan-assets/Anatomy%20of%20BAE.png?raw=true)
 1. **Title Bar:** Replace the default title BAE has prepared with your own text by clicking and typing over the default title. 
 2. **Timestamp Bar:** This bar tracks 
 3. **Volume Adjustment Bar:** This green bar is the form your imported audio will take.
