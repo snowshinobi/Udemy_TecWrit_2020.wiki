@@ -17,7 +17,7 @@ Download the raw episode file and additional audio (censors, other sound effects
 ![](https://github.com/snowshinobi/Udemy_TecWrit_2020/blob/orphan-assets/Import%20file%202.png?raw=true)
 3. Repeat the previous step for each file you will be using for your episode. 
 
-## Altering audio in BAE: Duplication, Splitting, Adjusting Volume, and Undoing Changes
+## Altering audio in BAE
 ### Track Navigation
 At the top of BAE is a row of grey buttons. Clicking the button that shows a black arrow will play and pause your audio. Clicking the button that shows a transparent arrow pointing to a vertical line will play your audio from the beginning, at 0 on the grey timestamp bar. 
 ![](https://github.com/snowshinobi/Udemy_TecWrit_2020/blob/orphan-assets/Buttons%20-%20track%20nav.png?raw=true)
