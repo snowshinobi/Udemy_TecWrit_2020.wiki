@@ -11,6 +11,7 @@ Download the raw episode file and additional audio (censors, other sound effects
 
 ## Importing files into BAE
 1. Open BAE by typing beautifulaudioeditor.appspot.com into the search bar. Select the "Demo" button to access the desktop editing page. 
+![](https://64.media.tumblr.com/656019b3ad4342d8e834262aaa3fd55f/f6f010943c136718-20/s2048x3072/55b5f8c849613f271aed709d58cb46a121c9eda9.png)
 2. Upload your raw episode file by clicking "Import" in the left-hand column. This will open a white box that allows you to choose one file to upload. Click "Import audio" to create a new track in BAE.
 ![](https://64.media.tumblr.com/4b4c2cb383e3329006f2c351b069f184/2fb8dc83c259237d-f6/s1280x1920/a3684689948f870104d8363a3f9ee8fce766673c.png)
 ![](https://64.media.tumblr.com/29e5add018137bb53da9b2e35178045b/2fb8dc83c259237d-38/s1280x1920/a7849c743f185db4354da1a1589da88b59f75acc.png)
