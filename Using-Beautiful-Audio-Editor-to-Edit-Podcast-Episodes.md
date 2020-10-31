@@ -42,7 +42,7 @@ To undo your previous action, click the grey button showing a black arrow pointi
 1. Locate the word(s) or phrase(s) you want to censor or add a sound effect to by clicking through the grey bar showing timestamps below the row of grey alteration buttons. Referring back to your transcript will expedite this process. 
 2. Drag your censor sound effect along its track until it sits below the location you identified in the previous step. 
 
-## Exporting your finished episode out of BAE 
+## Exporting your finished episode 
 1. Play the entire episode from beginning to end to ensure all audio elements are applied as desired. 
 2. Title your finished episode file by entering a new name in the black bar at the top of the page where BAE has set up a default name: "New Project. TODO: Make a beautiful sound."
 3. BAE offers two formats for your finished episode file: .wav and .mp3. Each has their own grey button located below the black title bar. Click either button to download your finished episode to your laptop. 
