@@ -19,7 +19,7 @@ Download the raw episode file and additional audio (censors, other sound effects
 
 ## Altering audio in BAE: Duplication, Splitting, Adjusting Volume, and Undoing Changes
 ### Track Navigation
-here's how the play/pause and back to zero buttons work 
+At the top of BAE is a row of grey buttons. Clicking the button that shows a black arrow will play and pause your audio. Clicking the button that shows a transparent arrow pointing to a vertical line will play your audio from the beginning, at 0 on the grey timestamp bar. 
 ![](https://github.com/snowshinobi/Udemy_TecWrit_2020/blob/orphan-assets/Buttons%20-%20track%20nav.png?raw=true)
 ### Duplication
 To duplicate audio for use in multiple locations in your episode, click the grey button that shows a horizontal stack of cards. This is Duplicate Section mode. Click on the audio you wish to duplicate; each click produces one copy of that file. 
