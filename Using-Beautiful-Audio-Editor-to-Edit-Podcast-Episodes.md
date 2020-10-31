@@ -51,8 +51,7 @@ To undo your previous action, click the grey button showing a black arrow pointi
 2. Title your finished episode file by entering a new name in the black bar at the top of the page where BAE has set up a default name: "New Project. TODO: Make a beautiful sound."
 3. BAE offers two formats for your finished episode file: .wav and .mp3. Each has their own grey button located below the black title bar. Click either button to download your finished episode to your laptop. 
 
-![](https://64.media.tumblr.com/44d0be1bc089bccab579edac407597be/2fb8dc83c259237d-63/s1280x1920/f195c88035b6925cb79a0a776cb68df08c4a4cb4.png)
-
+![](https://github.com/snowshinobi/Udemy_TecWrit_2020/blob/orphan-assets/Buttons%20-%20exporting.png?raw=true)
 # Results:
 You now have an edited podcast episode ready to be published on your platform of choice. 
 
