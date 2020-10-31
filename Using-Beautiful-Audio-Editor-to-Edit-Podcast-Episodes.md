@@ -60,4 +60,6 @@ You now have an edited podcast episode ready to be published on your platform of
 ![](https://64.media.tumblr.com/d3ffb32ce164986f160d73f074ccbfb6/2fb8dc83c259237d-55/s1280x1920/29d2eab5dd21f76d8fa03806d3d40ef6286273de.png)
 1. **Title Bar:** Replace the default title BAE has prepared with your own text by clicking and typing over the default title. 
 2. **Timestamp Bar:** This bar tracks 
-3. **Imported Audio File:** This green bar is the form your imported audio will take.
+3. **Volume Adjustment Bar:** This green bar is the form your imported audio will take.
+4. **Zoom Function:** Ba.
+5. **Record Button:** Ba.
