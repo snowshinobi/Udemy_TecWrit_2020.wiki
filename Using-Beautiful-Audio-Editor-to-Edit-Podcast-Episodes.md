@@ -13,26 +13,23 @@ Download the raw episode file and additional audio (censors, other sound effects
 1. Open BAE by typing beautifulaudioeditor.appspot.com into the search bar. Select the "Demo" button to access the desktop editing page. 
 ![](https://64.media.tumblr.com/78d1e39a9956e26dbe9ddf996e6c0eed/f6f010943c136718-22/s2048x3072/fa198c8794699a429f7261de9c00db6e3f30e5bd.png)
 2. Upload your raw episode file by clicking "Import" in the left-hand column. This will open a white box that allows you to choose one file to upload. Click "Import audio" to create a new track in BAE.
-![](https://64.media.tumblr.com/4b4c2cb383e3329006f2c351b069f184/2fb8dc83c259237d-f6/s1280x1920/a3684689948f870104d8363a3f9ee8fce766673c.png)
-![](https://64.media.tumblr.com/29e5add018137bb53da9b2e35178045b/2fb8dc83c259237d-38/s1280x1920/a7849c743f185db4354da1a1589da88b59f75acc.png)
+![](https://github.com/snowshinobi/Udemy_TecWrit_2020/blob/orphan-assets/Import%20file%201.png?raw=true)
+![](https://github.com/snowshinobi/Udemy_TecWrit_2020/blob/orphan-assets/Import%20file%202.png?raw=true)
 3. Repeat the previous step for each file you will be using for your episode. 
 
 ## Altering audio in BAE: Duplication, Splitting, Adjusting Volume, and Undoing Changes
 ### Track Navigation
 here's how the play/pause and back to zero buttons work 
-
+![](https://github.com/snowshinobi/Udemy_TecWrit_2020/blob/orphan-assets/Buttons%20-%20track%20nav.png?raw=true)
 ### Duplication
 To duplicate audio for use in multiple locations in your episode, click the grey button that shows a horizontal stack of cards. This is Duplicate Section mode. Click on the audio you wish to duplicate; each click produces one copy of that file. 
-![](https://64.media.tumblr.com/c46f93953a29c5f944d9a887e2bdd319/2fb8dc83c259237d-9c/s1280x1920/024cba0c70c9656b0414dc3fa4410c8b53a3327f.png)
-
+![](https://github.com/snowshinobi/Udemy_TecWrit_2020/blob/orphan-assets/Buttons%20-%20duplicate.png?raw=true)
 ### Splitting
 To split a larger audio file into smaller pieces, click the grey button that shows two rectangles separated by a dashed line. This is Split Selection mode. Use the plus-sign-shaped cursor to make precise cuts. 
-![](https://64.media.tumblr.com/9c8f46000899b6d53f01e273bb3e507f/2fb8dc83c259237d-3b/s1280x1920/64b24acab7e56045b51038cc4a9afecd30a3fa1b.png)
-
+![](https://github.com/snowshinobi/Udemy_TecWrit_2020/blob/orphan-assets/Buttons%20-%20split%20track.png?raw=true)
 ### Deletion
 To delete a piece of audio, click the grey button that shows a black "X" inside of a square. This is Remove Selection mode. Click on the audio you wish to delete. 
-![](https://64.media.tumblr.com/0a38da695299a39e7acbfc576dc15713/2fb8dc83c259237d-79/s1280x1920/86ef07e1265a6dcd28ce956c8383e8bed800870f.png)
-
+![](https://github.com/snowshinobi/Udemy_TecWrit_2020/blob/orphan-assets/Buttons%20-%20deletion.png?raw=true)
 ### Adjusting Volume
 There is a dark grey bar with a green line running through the middle of it beneath every audio track in BAE. Click and drag this green line upwards to increase the volume of that portion of the track; click and drag downwards to decrease the volume.
 
@@ -40,8 +37,7 @@ Clicking multiple times along this green line will create anchor points that all
 
 ### Undoing Changes
 To undo your previous action, click the grey button showing a black arrow pointing countr-clockwise or use the Command+Z or Control+Z keyboard shortcut. 
-![](https://64.media.tumblr.com/f309b26a25c35d86e02175c824cd36ff/2fb8dc83c259237d-b4/s1280x1920/0ef2b074ced6dafa81c2b45858bfae57307a8b21.png)
-
+![](https://github.com/snowshinobi/Udemy_TecWrit_2020/blob/orphan-assets/Buttons%20-%20undo.png?raw=true)
 ## Applying censors and sound effects to episode audio
 1. Locate the word(s) or phrase(s) you want to censor or add a sound effect to by clicking through the grey bar showing timestamps below the row of grey alteration buttons. Referring back to your transcript will expedite this process. 
 2. Drag your censor sound effect along its track until it sits below the location you identified in the previous step. 
