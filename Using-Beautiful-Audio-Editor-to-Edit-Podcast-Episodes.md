@@ -54,8 +54,8 @@ You now have an edited podcast episode ready to be published on your platform of
 # References
 ## The Anatomy of BAE 
 ![](https://github.com/snowshinobi/Udemy_TecWrit_2020/blob/orphan-assets/Anatomy%20of%20BAE.png?raw=true)
-**1. Title Bar:** This is the title of your final audio file. BAE offers a default title that you can change by clicking and typing over it. 
-**2. Timestamp Bar:** This bar marks the length of your audio file in hours, minutes, and seconds. 
+1. **Title Bar:** This is the title of your final audio file. BAE offers a default title that you can change by clicking and typing over it. 
+2. **Timestamp Bar:** This bar marks the length of your audio file in hours, minutes, and seconds. 
 3. **Volume Adjustment Bar:** This bar allows you to change the volume of a whole audio segment or parts within it. 
 4. **Zoom Function:** Move the slider to the right to zoom in and view your audio in minute detail; move it to the right to zoom back out.
 5. **Record Button:** This button allows you to create an new audio recording in BAE on its own track. 
