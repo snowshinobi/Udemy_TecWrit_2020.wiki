@@ -58,7 +58,7 @@ You now have an edited podcast episode ready to be published on your platform of
 
 # References
 ## The Anatomy of BAE 
-![](https://64.media.tumblr.com/a88b8271224ec7433abeeb388fb9c04a/2fb8dc83c259237d-76/s1280x1920/2b030192fcc0da7e6fead925001b38dea6f6b36f.png)
+![](https://64.media.tumblr.com/d3ffb32ce164986f160d73f074ccbfb6/2fb8dc83c259237d-55/s1280x1920/29d2eab5dd21f76d8fa03806d3d40ef6286273de.png)
 Title Bar: Replace the default title BAE has prepared with your own text by clicking and typing over the default title. 
 Timestamp Bar: This bar tracks 
 Imported Audio File: This green bar is the form your imported audio will take.
