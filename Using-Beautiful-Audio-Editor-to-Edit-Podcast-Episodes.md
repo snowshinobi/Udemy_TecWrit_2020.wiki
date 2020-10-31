@@ -57,5 +57,8 @@ To undo your previous action, click the grey button showing a black arrow pointi
 You now have an edited podcast episode ready to be published on your platform of choice. 
 
 # References
-## Anatomy of BAE 
+## The Anatomy of BAE 
 ![](https://64.media.tumblr.com/a88b8271224ec7433abeeb388fb9c04a/2fb8dc83c259237d-76/s1280x1920/2b030192fcc0da7e6fead925001b38dea6f6b36f.png)
+Title Bar: Replace the default title BAE has prepared with your own text by clicking and typing over the default title. 
+Timestamp Bar: This bar tracks 
+Imported Audio File: This green bar is the form your imported audio will take.
