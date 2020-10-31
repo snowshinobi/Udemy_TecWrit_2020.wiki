@@ -7,8 +7,7 @@ Consider typing a transcript of your audio file before beginning the editing sta
 
 # Tasks
 ## Preparing files for BAE
-1. Download the raw episode file and additional audio (censors, other sound effects) to your laptop if they are stored elsewhere (on a cell phone, etc).
-2. Check that your file formats are compatible with BAE. See the TITLE table for accepted and unaccepted formats.
+Download the raw episode file and additional audio (censors, other sound effects) to your laptop if they are stored elsewhere (on a cell phone, etc).
 
 ## Importing files into BAE
 1. Open BAE by typing beautifulaudioeditor.appspot.com into the search bar. Select the "Demo" button to access the desktop editing page. 
