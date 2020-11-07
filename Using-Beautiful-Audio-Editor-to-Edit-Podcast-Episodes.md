@@ -10,7 +10,7 @@ Consider typing a transcript of your audio file before beginning the editing sta
 Download the raw episode file and additional audio (censors, other sound effects) to your laptop if they are stored elsewhere (on a cell phone, etc).
 
 ## Importing files into BAE
-1. Open BAE by typing beautifulaudioeditor.appspot.com into the search bar. Select the "Demo" button to access the desktop editing page. 
+1. Open BAE by typing [beautifulaudioeditor.appspot.com](beautifulaudioeditor.appspot.com) into the search bar. Select the "Demo" button to access the desktop editing page. 
 ![](https://github.com/snowshinobi/Udemy_TecWrit_2020/blob/orphan-assets/Demo%20button.png?raw=true)
 2. Upload your raw episode file by clicking "Import" in the left-hand column. This will open a white box that allows you to choose one file to upload. Click "Import audio" to create a new track in BAE.
 ![](https://github.com/snowshinobi/Udemy_TecWrit_2020/blob/orphan-assets/Import%20file%201.png?raw=true)
