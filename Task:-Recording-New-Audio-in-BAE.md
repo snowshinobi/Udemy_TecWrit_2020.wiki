@@ -12,4 +12,3 @@ Mute all imported audio tracks by clicking the grey "mute" button to the left of
 
 ## Result
 A blue audio track will appear. The blue color differentiates newly recorded audio from the green imported audio tracks.
-![](https://user-images.githubusercontent.com/16858208/119240039-3f925d80-bb1b-11eb-9b2c-ff727ddfceb0.png)
