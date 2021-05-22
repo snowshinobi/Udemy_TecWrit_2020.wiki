@@ -31,11 +31,11 @@ Name your project by typing directly into the black bar at the very top of the s
 1. Identify the dark grey bar with a green line running through the middle of it. Every audio track in BAE has its own. 
 2. Click and drag this green line upwards to increase the volume of that portion of the track.
 3. Click and drag downwards to decrease the volume.
-4. Clicking multiple times along this green line will create anchor points that allow you to increase or decrease the volume of specific locations in your episode file and other audio elements.
+4. Clicking multiple times along this green to create anchor points. These allow you to increase or decrease the volume of specific locations in your episode file and audio chunks.
 
 ### Undoing Changes
 ![](https://user-images.githubusercontent.com/16858208/119234685-2b3f6800-bafd-11eb-9aa0-6ae2ab3d6b88.png)
 1. To undo your previous action, click the grey button showing a black arrow pointing counter-clockwise. You can also use the Command+Z or Control+Z keyboard shortcut.
 
 ## Result
-Ba ba ba
+These BAE tools allow users to create podcast episodes with 
