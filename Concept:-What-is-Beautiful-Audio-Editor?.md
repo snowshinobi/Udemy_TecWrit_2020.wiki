@@ -14,3 +14,6 @@ BAE helps users achieve the following goals:
 BAE allows users to: (teh tools you can use to edit audio, like the navigation tracks n so forth)
 1. Ba
 2. Ba
+
+## Prerequisites
+Consider typing a transcript of your audio file before beginning the editing stage. This helps one identify where sound effects and sensors should be placed. Transcripts also make your content accessible to listeners who are deaf or hard of hearing, listeners with audio processing issues, etc.
