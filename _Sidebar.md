@@ -5,6 +5,6 @@
 
 **Tasks**
 * [Importing Files into BAE](https://github.com/snowshinobi/Udemy_TecWrit_2020/wiki/Task:-Importing-Files-into-BAE)
-* Navigating Audio Tracks
+* [Altering Audio Tracks](https://github.com/snowshinobi/Udemy_TecWrit_2020/wiki/Task:--Altering-Audio-Tracks)
 * Applying Censors and Sound Effects
 * Exporting the Finished Episode
