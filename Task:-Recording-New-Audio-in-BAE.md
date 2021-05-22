@@ -8,7 +8,7 @@ Mute all imported audio tracks by clicking the grey "mute" button to the left of
 ## Steps
 1. Click the dark green, square button in the black bar at the bottom of BAE. This is the Record button. BAE will open a new audio track below your imported audio track(s). 
 ![](https://user-images.githubusercontent.com/16858208/119240026-31444180-bb1b-11eb-90f1-cb64d8c7edb2.png)
-2. Click the Record button again to end the recording. Newly recorded audio Newly recorded audio is blue. Imported audio is green. New recordings made in BAE 
-3. Ba
+2. Click the Record button again to end the recording. Newly recorded audio tracks are blue. This sets them apart from the green imported audio tracks. 
+![](https://user-images.githubusercontent.com/16858208/119240039-3f925d80-bb1b-11eb-9b2c-ff727ddfceb0.png)
 
 ## Result
