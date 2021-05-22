@@ -15,4 +15,4 @@ BAE allows users to:
 4. Export the final episode file in the user's desired format
 
 ## Prerequisites
-Consider typing a transcript of your audio file before beginning the editing stage. This helps one identify where sound effects and sensors should be placed. Transcripts also make your content accessible to listeners who are deaf or hard of hearing, listeners with audio processing issues, etc.
+Consider typing a transcript of your audio file before beginning the editing stage. This helps one identify where sound effects and sensors should be placed. Transcripts also make your content accessible to listeners who are deaf, hard of hearing, or have audiowho are deaf or hard of hearing, listeners with audio, hard of hearing, or have auditory processing issues. listeners with audio processing issues, etc.
