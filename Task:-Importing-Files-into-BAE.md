@@ -14,4 +14,4 @@ This document help you begin the file editing process by showing you how to impo
 3. Repeat the previous step for each file you will be using for your episode: sound effects, censors, and other clips.
 
 ## Result
-Each of your imported files will be displayed in own audio track in BAE. You are ready to begin putting them together. 
+Each of your imported files will be displayed in own audio track in BAE. You are ready to start putting them together. 
