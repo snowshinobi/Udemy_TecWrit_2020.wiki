@@ -1,10 +1,10 @@
-Title TItle BAE 
+**Using Beautiful Audio Editor to Edit Podcast Episodes**
 
 Concepts
 * What is Beautiful Audio Editor?
 
 Tasks
-* 
+* [Importing Files into BAE](https://github.com/snowshinobi/Udemy_TecWrit_2020/wiki/Task:-Importing-Files-into-BAE)
 * Navigating Audio Tracks
 * Applying Censors and Sound Effects
 * Exporting the Finished Episode
