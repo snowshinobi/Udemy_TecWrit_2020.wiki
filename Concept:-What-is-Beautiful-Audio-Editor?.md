@@ -12,5 +12,5 @@ BAE helps users achieve the following goals:
 3. Ba 
 
 BAE allows users to: (teh tools you can use to edit audio, like the navigation tracks n so forth)
-1. 
-2. 
+1. Ba
+2. Ba
