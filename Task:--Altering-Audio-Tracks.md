@@ -2,7 +2,7 @@
 This document will teach you how to how to alter your imported audio files, including splitting, duplication, deletion, adjusting volume, and undoing changes.
 
 ## Prerequisites 
-Name your project by typing directly into the black bar at the very top of the screen. BAE provides you with a default title: "ew project. TODO: Make a beautiful sound."
+Name your project by typing directly into the black bar at the very top of the screen. BAE provides you with a default title: "New project. TODO: Make a beautiful sound."
 
 ## Steps
 ### Track Navigation
