@@ -38,4 +38,4 @@ Name your project by typing directly into the black bar at the very top of the s
 1. To undo your previous action, click the grey button showing a black arrow pointing counter-clockwise. You can also use the Command+Z or Control+Z keyboard shortcut.
 
 ## Result
-These BAE tools allow users to create podcast episodes with 
+With these BAE tools, users can synthesize and pare down multiple pieces of audio into a full-fledged podcast episode. 
