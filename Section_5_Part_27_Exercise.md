@@ -1,4 +1,4 @@
-[ Meta: We gotta write a one-page instruction sheet on how to create a new github project. Ok. this is a TASK situation so let's look at the TASK template. ]
+[ Assignment: Qrite a one-page instruction sheet on how to create a new github project. (Use the Task template). ]
 
 # How to create a new project in Github
 ## Summary
