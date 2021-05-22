@@ -1,4 +1,4 @@
-#Overview
+# Overview
 This document will guide you through the tools provided by Beautiful Audio Editor.  
 
 ## Concepts
