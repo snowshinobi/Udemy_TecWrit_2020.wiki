@@ -10,7 +10,7 @@ This document will teach you how to how to alter your imported audio files, incl
 
 ### Splitting 
 ![](https://user-images.githubusercontent.com/16858208/119234646-0519c800-bafd-11eb-98c9-c491d0cca758.png)
-1. To split a larger audio file into smaller pieces, click the grey button that shows two rectangles separated by a dashed line. Use the plus sign shaped cursor to make precise cuts.  
+1. To split a larger audio file into smaller pieces, click the grey button that shows two rectangles separated by a dashed line. The cursor will become a plus sign, allowing for precise cuts.
 2. Click on split audio pieces to move them anywhere along their track. 
 
 ### Duplication
