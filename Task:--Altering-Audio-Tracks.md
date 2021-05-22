@@ -1,27 +1,32 @@
 ## Summary
 This document will teach you how to how to alter your imported audio files, including splitting, duplication, deletion, adjusting volume, and undoing changes.
 
-## Prerequisites
+## Steps
+### Track Navigation
 1. Identify the row of grey buttons at the top of BAE.
 ![](https://user-images.githubusercontent.com/16858208/119234635-f59a7f00-bafc-11eb-9644-6f844032417f.png)
 2. Clicking the button that shows a black arrow will play and pause your audio.
 3. Clicking the button that shows a transparent arrow pointing to a vertical line will play your audio from the beginning, at 0 on the grey timestamp bar.
 
-## Steps
 ### Splitting 
 ![](https://user-images.githubusercontent.com/16858208/119234646-0519c800-bafd-11eb-98c9-c491d0cca758.png)
 1. To split a larger audio file into smaller pieces, click the grey button that shows two rectangles separated by a dashed line. This is Split Selection mode. Use the plus-sign-shaped cursor to make precise cuts.
+
 ### Duplication
 ![](https://user-images.githubusercontent.com/16858208/119234640-fdf2ba00-bafc-11eb-8a49-ea3e4c4266c9.png)
 1. To duplicate audio for use in multiple locations in your episode, click the grey button that shows a horizontal stack of cards. This is Duplicate Section mode. Click on the audio you wish to duplicate; each click produces one copy of that file.
+
 ### Deletion
 ![](https://user-images.githubusercontent.com/16858208/119234659-0fd45d00-bafd-11eb-8ad7-e14d4b2895e4.png)
 1. To delete a piece of audio, click the grey button that shows a black "X" inside of a square. This is Remove Selection mode. Click on the audio you wish to delete.
+
 ### Volume Adjustment
 1. There is a dark grey bar with a green line running through the middle of it beneath every audio track in BAE. Click and drag this green line upwards to increase the volume of that portion of the track; click and drag downwards to decrease the volume.
 2. Clicking multiple times along this green line will create anchor points that allow you to increase or decrease the volume of specific locations in your episode file and other audio elements.
+
 ### Undoing Changes
 ![](https://user-images.githubusercontent.com/16858208/119234685-2b3f6800-bafd-11eb-9aa0-6ae2ab3d6b88.png)
 1. To undo your previous action, click the grey button showing a black arrow pointing counter-clockwise. You can also use the Command+Z or Control+Z keyboard shortcut.
 
 ## Result
+Ba ba ba
