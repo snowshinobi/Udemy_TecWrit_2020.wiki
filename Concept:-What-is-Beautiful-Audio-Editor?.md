@@ -2,7 +2,7 @@
 This document will briefly describe Beautiful Audio Editor and the tools it provides.
 
 ## What is Beautiful Audio Editor (BAE)?
-Beautiful Audio Editor is an audio editing app. It allows users to import audio files, like music and raw podcast recordings, and edit them in your browser. 
+Beautiful Audio Editor is an audio editing application. It allows users to import audio files, like music and raw podcast recordings, and edit them in your browser. 
 While BAE does not have as many tools as programs like Audacity, it does not take up any hard drive space on your device. This makes BAE ideal for users with simple projects and limited storage.  
 
 BAE helps users achieve the following goals: 
