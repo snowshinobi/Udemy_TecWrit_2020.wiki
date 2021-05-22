@@ -1,4 +1,3 @@
-# Concept
 ## Summary
 This document will briefly describe Beautiful Audio Editor and the tools it provides.
 
