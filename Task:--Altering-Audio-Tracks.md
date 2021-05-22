@@ -7,9 +7,9 @@ Name your project by typing directly into the black bar at the very top of the s
 ## Steps
 ### Track Navigation
 1. Identify the row of grey buttons below the black title bar.
-![](https://user-images.githubusercontent.com/16858208/119234635-f59a7f00-bafc-11eb-9644-6f844032417f.png)
 2. Clicking the button that shows a black arrow will play and pause your audio.
 3. Clicking the button that shows a transparent arrow pointing to a vertical line will play your audio from the beginning, at 0 on the grey timestamp bar.
+![](https://user-images.githubusercontent.com/16858208/119234635-f59a7f00-bafc-11eb-9644-6f844032417f.png)
 
 ### Duplication
 1. To duplicate audio for use in multiple locations in your episode, click the grey button that shows a horizontal stack of cards. This is Duplicate Section mode. 
