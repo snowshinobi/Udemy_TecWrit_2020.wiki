@@ -1,9 +1,12 @@
 ## Summary
 This document will teach you how to how to alter your imported audio files, including splitting, duplication, deletion, adjusting volume, and undoing changes.
 
+## Prerequisites 
+Name your project by typing directly into the black bar at the very top of the screen. BAE provides you with a default title: "ew project. TODO: Make a beautiful sound."
+
 ## Steps
 ### Track Navigation
-1. Identify the row of grey buttons at the top of BAE.
+1. Identify the row of grey buttons below the black title bar.
 ![](https://user-images.githubusercontent.com/16858208/119234635-f59a7f00-bafc-11eb-9644-6f844032417f.png)
 2. Clicking the button that shows a black arrow will play and pause your audio.
 3. Clicking the button that shows a transparent arrow pointing to a vertical line will play your audio from the beginning, at 0 on the grey timestamp bar.
@@ -15,11 +18,13 @@ This document will teach you how to how to alter your imported audio files, incl
 
 ### Duplication
 ![](https://user-images.githubusercontent.com/16858208/119234640-fdf2ba00-bafc-11eb-8a49-ea3e4c4266c9.png)
-1. To duplicate audio for use in multiple locations in your episode, click the grey button that shows a horizontal stack of cards. This is Duplicate Section mode. Click on the audio you wish to duplicate; each click produces one copy of that file.
+1. To duplicate audio for use in multiple locations in your episode, click the grey button that shows a horizontal stack of cards. This is Duplicate Section mode. 
+2. Click on the audio you wish to duplicate. Each click produces one copy of that file.
 
 ### Deletion
 ![](https://user-images.githubusercontent.com/16858208/119234659-0fd45d00-bafd-11eb-8ad7-e14d4b2895e4.png)
-1. To delete a piece of audio, click the grey button that shows a black "X" inside of a square. This is Remove Selection mode. Click on the audio you wish to delete.
+1. To delete a piece of audio, click the grey button that shows a black "X" inside of a square. This is Remove Selection mode. 
+2. Click on the audio you wish to delete.
 
 ### Volume Adjustment
 ![](https://user-images.githubusercontent.com/16858208/119235928-c8e96600-bb02-11eb-8d6e-2d7b58120aa8.png)
