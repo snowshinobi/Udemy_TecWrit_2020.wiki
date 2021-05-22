@@ -1,4 +1,4 @@
-## How to Edit Podcast Episodes Using Beautiful Audio Editor
+How to Edit Podcast Episodes Using Beautiful Audio Editor
 
 **Concepts**
 * What is Beautiful Audio Editor?
