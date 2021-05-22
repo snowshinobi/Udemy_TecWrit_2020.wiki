@@ -21,6 +21,7 @@ This document will teach you how to how to alter your imported audio files, incl
 1. To delete a piece of audio, click the grey button that shows a black "X" inside of a square. This is Remove Selection mode. Click on the audio you wish to delete.
 
 ### Volume Adjustment
+![](https://user-images.githubusercontent.com/16858208/119235928-c8e96600-bb02-11eb-8d6e-2d7b58120aa8.png)
 1. There is a dark grey bar with a green line running through the middle of it beneath every audio track in BAE. Click and drag this green line upwards to increase the volume of that portion of the track; click and drag downwards to decrease the volume.
 2. Clicking multiple times along this green line will create anchor points that allow you to increase or decrease the volume of specific locations in your episode file and other audio elements.
 
