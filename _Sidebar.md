@@ -10,4 +10,4 @@
 * [Exporting the Finished Episode](https://github.com/snowshinobi/Udemy_TecWrit_2020/wiki/Task:-Exporting-a-finished-episode)
 
 **References**
-* Ba ba
+* [Anatomy of BAE](https://github.com/snowshinobi/Udemy_TecWrit_2020/wiki/Reference:-Anatomy-of-BAE)
