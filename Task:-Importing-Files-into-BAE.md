@@ -15,4 +15,4 @@ This document help you begin the file editing process by showing you how to impo
 3. Repeat steps 2 and 3 for each audio file you will be using for your episode. Each imported file will appear in its own audio track.
 
 ## Result
-Desired audio files have been successfully uploaded into BAE.
+You have successfully uploaded podcast audio files into BAE.
