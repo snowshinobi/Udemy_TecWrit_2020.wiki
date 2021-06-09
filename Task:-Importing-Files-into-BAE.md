@@ -14,4 +14,4 @@ This document help you begin the file editing process by showing you how to impo
 3. Repeat the previous step for each file you will be using for your episode: sound effects, censors, and other clips. Each of your imported files will appear in its own audio track.
 
 ## Result
-You have successfully imported your file(s) into BAE.
+You have successfully imported your podcast audio file(s) into BAE.
