@@ -2,7 +2,7 @@
 This document will teach you how to how to alter your imported audio files, including duplication, splitting, deletion, adjusting volume, and undoing changes.
 
 ## Prerequisites 
-Name your project by typing directly into the black bar at the very top of the screen. BAE provides you with a default title: "New project. TODO: Make a beautiful sound."
+Make sure to name your project. See the [Naming Your Audio Project](https://github.com/snowshinobi/Udemy_TecWrit_2020/wiki/Task:-Naming-your-Audio-Project) page
 
 ## Steps
 ### Track Navigation
