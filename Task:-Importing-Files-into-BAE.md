@@ -8,9 +8,10 @@ This document help you begin the file editing process by showing you how to impo
 1. Open BAE by typing beautifulaudioeditor.appspot.com into the search bar. Select the "Demo" button to access the desktop editing page.
 ![](https://user-images.githubusercontent.com/16858208/119234571-a8b6a880-bafc-11eb-8aae-740ee07a702a.png)
 
-2. To upload audio files, click "Import" in the left-hand column. This will open a white box that allows you to choose one file to upload. Click "Import audio" to create a new track.
-![](https://user-images.githubusercontent.com/16858208/119234620-e9aebd00-bafc-11eb-8f74-5112532c4795.png)
-
+2. To upload audio files, click the "Import" in the left-hand column. 
+![](https://user-images.githubusercontent.com/16858208/121440208-78249a80-c955-11eb-83e9-f67d854639fb.png)
+3. A white box that lists supported and unsupported audio file formats will appear. Click the "Import audio" button to select a file to upload to BAE.
+![](https://user-images.githubusercontent.com/16858208/121440224-82469900-c955-11eb-923b-280c1e7dcea5.png)
 3. Repeat the previous step for each audio file you will be using for your episode. Each imported file will appear in its own audio track.
 
 ## Result
