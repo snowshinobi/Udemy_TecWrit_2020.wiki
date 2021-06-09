@@ -11,7 +11,7 @@ This document help you begin the file editing process by showing you how to impo
 2. Upload your raw episode file by clicking "Import" in the left-hand column. This will open a white box that allows you to choose one file to upload. Click "Import audio" to create a new track.
 ![](https://user-images.githubusercontent.com/16858208/119234620-e9aebd00-bafc-11eb-8f74-5112532c4795.png)
 
-3. Repeat the previous step for each file you will be using for your episode: sound effects, censors, and other clips. Each of your imported files will appear in its own audio track.
+3. Repeat the previous step for each audio file you will be using for your episode. Each imported file will appear in its own audio track.
 
 ## Result
 You have successfully imported your podcast audio file(s) into BAE.
