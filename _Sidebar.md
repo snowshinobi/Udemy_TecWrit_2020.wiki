@@ -2,6 +2,7 @@
 
 **Concepts**
 * [What is Beautiful Audio Editor (BAE)?](https://github.com/snowshinobi/Udemy_TecWrit_2020/wiki/Concept:-What-is-Beautiful-Audio-Editor%3F)
+* [Why are Transcripts Important?](https://github.com/snowshinobi/Udemy_TecWrit_2020/wiki/Concept:-Why-are-Transcripts-Important%3F)
 
 **Tasks**
 * [Importing Files into BAE](https://github.com/snowshinobi/Udemy_TecWrit_2020/wiki/Task:-Importing-Files-into-BAE)
