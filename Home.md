@@ -1,1 +1,1 @@
-Welcome to the Udemy_TechWrit_2020 page.
+This wiki will teach you how to edit podcast episodes using Beautiful Audio Editor.
