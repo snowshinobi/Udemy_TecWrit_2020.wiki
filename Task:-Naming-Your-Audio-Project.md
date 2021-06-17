@@ -1,5 +1,5 @@
 ## Summary 
-This document explains how to name your audio project.
+This document shows you how to name your audio project.
 
 ## Steps 
 1. Click the green default title in the black bar at the top of BAE. It reads "New project. TODO: Make a beautiful sound." 
