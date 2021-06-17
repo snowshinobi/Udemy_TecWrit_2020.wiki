@@ -12,26 +12,26 @@ This document teaches you how to split, duplicate, delete, adjust volume of, and
 ![](https://user-images.githubusercontent.com/16858208/119234635-f59a7f00-bafc-11eb-9644-6f844032417f.png)
 
 ### Splitting 
-1. To split a larger audio file into smaller pieces, click the grey button that shows two rectangles separated by a dashed line.
+1. Enter Split Selection mode by clicking the grey button that shows two rectangles separated by a dashed line.
 2. Click inside a piece of audio with the plus sign shaped cursor to split it.
 2. Click and drag split audio pieces to move them anywhere along their track. 
 ![](https://user-images.githubusercontent.com/16858208/119234646-0519c800-bafd-11eb-98c9-c491d0cca758.png)
 
 ### Duplication
-1. To duplicate audio, click the grey button that shows a horizontal stack of cards. 
-2. Click on a piece of audio to duplicate it. Each click produces one copy of that file.
+1. Enter Duplicate Selection mode by clicking the grey button that shows a horizontal stack of cards. 
+2. Click on a piece of audio to duplicate it.
 ![](https://user-images.githubusercontent.com/16858208/119234640-fdf2ba00-bafc-11eb-8a49-ea3e4c4266c9.png)
 
 ### Deletion
-1. To delete a piece of audio, click the grey button that shows a black "X" inside of a square.
+1. Enter Remove Selection mode by clicking the grey button that shows a black "X" inside of a square.
 2. Click on a piece of audio to delete it.
 ![](https://user-images.githubusercontent.com/16858208/119234659-0fd45d00-bafd-11eb-8ad7-e14d4b2895e4.png)
 
 ### Volume Adjustment
-1. To adjust the volume of an audio track, locate the dark grey bar with a green line running through the middle of it. Every audio track in BAE has its own. 
-2. Click and drag this green line upwards to increase the volume of that portion of the track.
-3. Click and drag downwards to decrease the volume.
-4. Clicking multiple times along this green to create anchor points. These allow you to increase or decrease the volume of specific locations in your episode file and audio chunks.
+1. Locate the dark grey bar beneath it.
+2. To increase the volume of that track, click the green line bisecting the dark grey bar and drag it upwards.
+3. To decrease the volume of that track, click and drag the green line downwards.
+4. Create anchor points by clicking multiple times along the green line. These anchor points allow you to increase or decrease the volume of specific locations in the audio track.
 ![](https://user-images.githubusercontent.com/16858208/119235928-c8e96600-bb02-11eb-8d6e-2d7b58120aa8.png)
 
 ### Undoing Changes
