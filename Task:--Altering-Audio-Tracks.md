@@ -12,7 +12,8 @@ This document teaches you how to split, duplicate, delete, adjust volume of, and
 ![](https://user-images.githubusercontent.com/16858208/119234635-f59a7f00-bafc-11eb-9644-6f844032417f.png)
 
 ### Splitting 
-1. To split a larger audio file into smaller pieces, click the grey button that shows two rectangles separated by a dashed line. The cursor will become a plus sign, allowing for precise cuts.
+1. To split a larger audio file into smaller pieces, click the grey button that shows two rectangles separated by a dashed line.
+2. Click inside a piece of audio with the plus sign shaped cursor to split it.
 2. Click and drag split audio pieces to move them anywhere along their track. 
 ![](https://user-images.githubusercontent.com/16858208/119234646-0519c800-bafd-11eb-98c9-c491d0cca758.png)
 
