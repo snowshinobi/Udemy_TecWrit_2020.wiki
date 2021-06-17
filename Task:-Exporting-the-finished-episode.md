@@ -1,5 +1,5 @@
 ## Summary
-This document explains how to export the finished podcast episode out of BAE in various forms. 
+This document explains how to export the finished podcast episode out of BAE. 
 
 ## Steps
 1. BAE offers .wav and .mp3 file formats. Each option is represented by a labelled button with an arrow pointing down. 
