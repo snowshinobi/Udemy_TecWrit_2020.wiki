@@ -38,4 +38,4 @@ This document teaches you how to how to split, duplicate, delete, adjust volume 
 ![](https://user-images.githubusercontent.com/16858208/119234685-2b3f6800-bafd-11eb-9aa0-6ae2ab3d6b88.png)
 
 ## Result
-You can now split, duplicate, delete, adjust volume of, and undo changes to audio in your podcast episode.
+You can now split, duplicate, delete, adjust volume of, and undo changes to audio for your podcast episode.
