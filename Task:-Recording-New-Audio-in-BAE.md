@@ -1,5 +1,5 @@
 ## Summary
-This document will teach you how to record new audio directly in BAE to supplement your imported files. 
+This document shows you how to record new audio directly in BAE to supplement your imported files. 
 
 ## Prerequisites
 * Make sure all imported audio tracks are muted. See [Muting Audio Tracks](https://github.com/snowshinobi/Udemy_TecWrit_2020/wiki/Task:-Muting-Audio-Tracks-in-BAE). 
