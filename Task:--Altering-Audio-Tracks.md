@@ -1,5 +1,5 @@
 ## Summary
-This document will teach you how to how to alter your imported audio files, including duplication, splitting, deletion, adjusting volume, and undoing changes.
+This document will teach you how to how to split, duplicate, delete, adjust volume of, and undo changes to your audio files in BAE.
 
 ## Prerequisites 
 * Make sure to name your project. See [Naming Your Audio Project](https://github.com/snowshinobi/Udemy_TecWrit_2020/wiki/Task:-Naming-your-Audio-Project).
@@ -11,15 +11,15 @@ This document will teach you how to how to alter your imported audio files, incl
 3. To play your audio from the beginning, click the Set Time To Zero button. It shows a transparent triangle pointing to a horizontal line to its left.
 ![](https://user-images.githubusercontent.com/16858208/119234635-f59a7f00-bafc-11eb-9644-6f844032417f.png)
 
-### Duplication
-1. To duplicate audio for use in multiple locations in your episode, click the grey button that shows a horizontal stack of cards. This is Duplicate Section mode. 
-2. Click on the audio you wish to duplicate. Each click produces one copy of that file.
-![](https://user-images.githubusercontent.com/16858208/119234640-fdf2ba00-bafc-11eb-8a49-ea3e4c4266c9.png)
-
 ### Splitting 
 1. To split a larger audio file into smaller pieces, click the grey button that shows two rectangles separated by a dashed line. The cursor will become a plus sign, allowing for precise cuts.
 2. Click on split audio pieces to move them anywhere along their track. 
 ![](https://user-images.githubusercontent.com/16858208/119234646-0519c800-bafd-11eb-98c9-c491d0cca758.png)
+
+### Duplication
+1. To duplicate audio, click the grey button that shows a horizontal stack of cards. This is Duplicate Section mode. 
+2. Click on the audio you wish to duplicate. Each click produces one copy of that file.
+![](https://user-images.githubusercontent.com/16858208/119234640-fdf2ba00-bafc-11eb-8a49-ea3e4c4266c9.png)
 
 ### Deletion
 1. To delete a piece of audio, click the grey button that shows a black "X" inside of a square. This is Remove Selection mode. 
