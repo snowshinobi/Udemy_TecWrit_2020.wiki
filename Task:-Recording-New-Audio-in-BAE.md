@@ -2,7 +2,7 @@
 This document will teach you how to record new audio directly in BAE to supplement your imported files. 
 
 ## Prerequisites
-* Make sure all imported audio tracks are muted. See the [Muting Audio Tracks](https://github.com/snowshinobi/Udemy_TecWrit_2020/wiki/Task:-Muting-Audio-Tracks-in-BAE) page. 
+* Make sure all imported audio tracks are muted. See [Muting Audio Tracks](https://github.com/snowshinobi/Udemy_TecWrit_2020/wiki/Task:-Muting-Audio-Tracks-in-BAE). 
 
 ## Steps
 1. To start the recording, click the record button in the black bar at the bottom of the BAE screen. BAE will open a new audio track below your imported audio track(s). 
