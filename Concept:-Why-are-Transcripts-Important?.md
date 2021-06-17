@@ -1,5 +1,5 @@
 ## Summary
-This document will explain how transcripts benefit the creators and listeners of audio projects.
+This document explains how transcripts benefit the creators and listeners of audio projects.
 
 ## What are Transcripts? 
 Transcripts are written copies of audio content. There are many styles of transcript writing, including interview transcripts, video captions, podcast episode transcripts, and more. 
