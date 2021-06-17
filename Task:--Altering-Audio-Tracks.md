@@ -17,13 +17,14 @@ This document will teach you how to how to split, duplicate, delete, adjust volu
 ![](https://user-images.githubusercontent.com/16858208/119234646-0519c800-bafd-11eb-98c9-c491d0cca758.png)
 
 ### Duplication
-1. To duplicate audio, click the grey button that shows a horizontal stack of cards. This is Duplicate Section mode. 
+1. To duplicate audio, click the grey button that shows a horizontal stack of cards. 
 2. Click on the audio you wish to duplicate. Each click produces one copy of that file.
 ![](https://user-images.githubusercontent.com/16858208/119234640-fdf2ba00-bafc-11eb-8a49-ea3e4c4266c9.png)
 
 ### Deletion
-1. To delete a piece of audio, click the grey button that shows a black "X" inside of a square. This is Remove Selection mode. 
+1. To delete a piece of audio, click the grey button that shows a black "X" inside of a square.
 2. Click on the audio you wish to delete.
+3. baba
 ![](https://user-images.githubusercontent.com/16858208/119234659-0fd45d00-bafd-11eb-8ad7-e14d4b2895e4.png)
 
 ### Volume Adjustment
