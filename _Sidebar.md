@@ -11,6 +11,7 @@
 * [Altering Audio: Track Navigation](https://github.com/snowshinobi/Udemy_TecWrit_2020/wiki/Altering-Audio:-Track-Navigation)
 * [Altering Audio: Duplication](https://github.com/snowshinobi/Udemy_TecWrit_2020/wiki/Altering-Audio:-Duplication)
 * [Altering Audio: Splitting](https://github.com/snowshinobi/Udemy_TecWrit_2020/wiki/Altering-Audio:-Splitting)
+* [Altering Audio: Deletion](https://github.com/snowshinobi/Udemy_TecWrit_2020/wiki/Altering-Audio:-Deletion)
 * [Muting Audio Tracks](https://github.com/snowshinobi/Udemy_TecWrit_2020/wiki/Task:-Muting-Audio-Tracks-in-BAE)
 * [Recording New Audio in BAE](https://github.com/snowshinobi/Udemy_TecWrit_2020/wiki/Task:-Recording-New-Audio-in-BAE)
 * [Exporting the Finished Episode](https://github.com/snowshinobi/Udemy_TecWrit_2020/wiki/Task:-Exporting-the-finished-episode)
