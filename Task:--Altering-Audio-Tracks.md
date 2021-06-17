@@ -24,11 +24,10 @@ This document will teach you how to how to split, duplicate, delete, adjust volu
 ### Deletion
 1. To delete a piece of audio, click the grey button that shows a black "X" inside of a square.
 2. Click on the audio you wish to delete.
-3. baba
 ![](https://user-images.githubusercontent.com/16858208/119234659-0fd45d00-bafd-11eb-8ad7-e14d4b2895e4.png)
 
 ### Volume Adjustment
-1. Identify the dark grey bar with a green line running through the middle of it. Every audio track in BAE has its own. 
+1. To adjust the volume of an audio track, locate the dark grey bar with a green line running through the middle of it. Every audio track in BAE has its own. 
 2. Click and drag this green line upwards to increase the volume of that portion of the track.
 3. Click and drag downwards to decrease the volume.
 4. Clicking multiple times along this green to create anchor points. These allow you to increase or decrease the volume of specific locations in your episode file and audio chunks.
