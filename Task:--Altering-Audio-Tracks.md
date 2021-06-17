@@ -38,4 +38,4 @@ This document will teach you how to how to split, duplicate, delete, adjust volu
 ![](https://user-images.githubusercontent.com/16858208/119234685-2b3f6800-bafd-11eb-9aa0-6ae2ab3d6b88.png)
 
 ## Result
-With these BAE tools, users can synthesize and pare down multiple pieces of audio into a full-fledged podcast episode. 
+Users can now split, duplicate, delete, adjust volume of, and undo changes to podcast episode audio. 
