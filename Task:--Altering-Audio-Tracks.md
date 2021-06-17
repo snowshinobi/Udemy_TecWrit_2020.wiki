@@ -1,5 +1,5 @@
 ## Summary
-This document will teach you how to how to split, duplicate, delete, adjust volume of, and undo changes to your audio files in BAE.
+This document teaches you how to how to split, duplicate, delete, adjust volume of, and undo changes to your audio files in BAE.
 
 ## Prerequisites 
 * Make sure to name your project. See [Naming Your Audio Project](https://github.com/snowshinobi/Udemy_TecWrit_2020/wiki/Task:-Naming-your-Audio-Project).
