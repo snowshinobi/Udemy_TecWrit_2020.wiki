@@ -1,5 +1,5 @@
 ## Summary
-This document will teach you how to mute audio tracks.
+This document teaches you how to mute audio tracks.
 
 ## Steps
 1. Click the grey "mute" button to the left of each audio track you wish to mute. Muted channels take on a grey cast.
