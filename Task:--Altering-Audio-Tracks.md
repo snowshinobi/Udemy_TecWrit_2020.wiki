@@ -6,8 +6,8 @@ This document teaches you how to split, duplicate, delete, adjust volume of, and
 
 ## Steps
 ### Track Navigation
-1. To play your audio, click the Play button. It shows a black triangle pointing to the right.
-2. To pause your audio, click the play button again. 
+1. To play your audio, click the Play button. It shows a black triangle pointing to the right. 
+2. To pause your audio, click the play button again. You can also play and pause audio using the space bar.  
 3. To play your audio from the beginning, click the Set Time To Zero button. It shows a transparent triangle pointing to a horizontal line to its left.
 ![](https://user-images.githubusercontent.com/16858208/119234635-f59a7f00-bafc-11eb-9644-6f844032417f.png)
 
