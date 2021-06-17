@@ -1,5 +1,5 @@
 ## Summary
-This document help you begin the file editing process by showing you how to import files into BAE. 
+This document will explain how to import files into BAE. 
 
 ## Prerequisites
 * Consider typing a transcript of your audio file before you begin editing. See [Why Are Transcripts Important?](https://github.com/snowshinobi/Udemy_TecWrit_2020/wiki/Concept:-Why-are-Transcripts-Important%3F)
