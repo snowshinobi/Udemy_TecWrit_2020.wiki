@@ -7,8 +7,9 @@ This document will teach you how to how to alter your imported audio files, incl
 ## Steps
 ### Track Navigation
 1. Identify the row of grey buttons below the black title bar.
-2. Clicking the button that shows a black arrow will play and pause your audio.
-3. Clicking the button that shows a transparent arrow pointing to a vertical line will play your audio from the beginning, at 0 on the grey timestamp bar.
+2. To play your audio, click the Play button. It shows a black triangle pointing to the right.
+3. To pause your audio, click the play button again. 
+4. To play your audio from the beginning, click the Set Time To Zero button. It shows a transparent triangle pointing to a horizontal line to its left.
 ![](https://user-images.githubusercontent.com/16858208/119234635-f59a7f00-bafc-11eb-9644-6f844032417f.png)
 
 ### Duplication
