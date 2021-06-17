@@ -1,1 +1,0 @@
-This wiki will teach you how to use Beautiful Audio Editor.
