@@ -13,5 +13,5 @@ Writing transcripts for your audio projects can expedite the editing process. Tr
 Transcripts benefit both you and your listenership by making your audio content accessible for a larger audience, including: 
 * people who are deaf or hard of hearing
 * people with auditory processing issues
-* people who prefer to read along with audio content 
+* people who like to read along with audio content 
 * people who want to directly quote your work 
