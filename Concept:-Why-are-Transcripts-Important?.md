@@ -2,7 +2,7 @@
 This document explains how transcripts help both creators and listeners of audio projects.
 
 ## What are Transcripts? 
-Transcripts are written copies of audio content. There are many styles of transcript writing, including interview transcripts, video captions, podcast episode transcripts, and more. 
+Transcripts are written copies of audio content. There are many styles of transcript writing: interview transcripts, video captions, podcast episode transcripts, and more. 
 
 ## Why are Transcripts Important?
 Writing transcripts for your audio projects can expedite the editing process. Transcripts allow you to:
