@@ -10,4 +10,4 @@ This document will teach you how to record new audio directly in BAE to suppleme
 2. Click the Record button again to end the recording.
 
 ## Result
-A new audio track will appear below your imported audio track(s).
+A new audio track will appear below your imported audio track(s). See [Anatomy of BAE](https://github.com/snowshinobi/Udemy_TecWrit_2020/wiki/Reference:-Anatomy-of-BAE).
