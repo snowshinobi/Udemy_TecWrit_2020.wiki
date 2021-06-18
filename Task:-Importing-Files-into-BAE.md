@@ -5,7 +5,7 @@ This document explains how to import files into BAE.
 * Consider typing a transcript of your audio file before you begin editing. See [Why Are Transcripts Important?](https://github.com/snowshinobi/Udemy_TecWrit_2020/wiki/Concept:-Why-are-Transcripts-Important%3F)
 
 ## Steps
-1. Open BAE by typing [https://beautifulaudioeditor.appspot.com/](https://beautifulaudioeditor.appspot.com/) into the search bar. Select the "Demo" button to access the desktop editing page.
+1. Open BAE by typing [https://beautifulaudioeditor.appspot.com](https://beautifulaudioeditor.appspot.com) into the search bar. Select the "Demo" button to access the desktop editing page.
 
 ![](https://user-images.githubusercontent.com/16858208/119234571-a8b6a880-bafc-11eb-8aae-740ee07a702a.png)
 
