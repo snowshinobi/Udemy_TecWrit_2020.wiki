@@ -8,7 +8,7 @@ Transcripts are written copies of audio content. There are many styles of transc
 Writing transcripts for your audio projects can expedite the editing process. Transcripts allow you to:
 * mark where to make cuts to your audio file(s)
 * highlight specific words and phrases over which to apply censors
-* indicate where you would like to put sound effects or other clips 
+* plan where to place sound effects or other clips 
 
 Transcripts benefit both you and your listenership by making your audio content accessible for a larger audience, including people: 
 * who are deaf or hard of hearing
