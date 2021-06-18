@@ -4,7 +4,7 @@ This document briefly describes [Beautiful Audio Editor](https://www.dropbox.com
 ## What is Beautiful Audio Editor (BAE)?
 Beautiful Audio Editor is an audio editing application. BAE allows users to import, create, and edit audio files in browser; there is nothing to install.
 
-While BAE does not have as many tools as programs like [Audacity](https://www.audacityteam.org/), it does not take up any hard drive space on your device. This makes BAE ideal for users with simple projects.  
+While BAE does not have as many tools as programs like [Audacity](https://www.audacityteam.org/), it does not take up any hard drive space on your device. This makes BAE ideal for users with simple projects such as podcast episodes.  
 
 BAE helps users achieve the following goals: 
 1. Create and edit podcast episodes 
