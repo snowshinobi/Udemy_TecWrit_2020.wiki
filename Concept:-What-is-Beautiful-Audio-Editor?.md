@@ -6,9 +6,6 @@ Beautiful Audio Editor is an audio editing application. BAE allows users to impo
 
 While BAE does not have as many tools as programs like [Audacity](https://www.audacityteam.org/), it does not take up any hard drive space on your device. This makes BAE ideal for users with simple projects such as podcast episodes.  
 
-BAE helps users achieve the following goals: 
-1. Create and edit podcast episodes 
-
 BAE allows users to: 
 1. Compile multiple audio files into one episode file
 2. Split, duplicate, and otherwise alter audio files 
