@@ -10,8 +10,8 @@ Writing transcripts for your audio projects can expedite the editing process. Tr
 * highlight specific words and phrases over which to apply censors
 * indicate where you would like to put sound effects or other clips 
 
-Transcripts benefit both you and your listenership by making your audio content accessible for a larger audience, including: 
-* people who are deaf or hard of hearing
-* people with auditory processing issues
-* people who like to read along with audio content 
-* people who want to directly quote your work 
+Transcripts benefit both you and your listenership by making your audio content accessible for a larger audience, including people: 
+* who are deaf or hard of hearing
+* with auditory processing issues
+* who like to read along with audio content 
+* who want to directly quote your work 
