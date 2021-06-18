@@ -1,5 +1,5 @@
 ## Summary
-This document briefly describes Beautiful Audio Editor and the tools it provides.
+This document briefly describes [Beautiful Audio Editor](https://www.dropbox.com/s/si5npklutr7xid4/Screen%20Shot%202021-06-17%20at%209.41.54%20PM.png?dl=0) and the tools it provides.
 
 ## What is Beautiful Audio Editor (BAE)?
 Beautiful Audio Editor is an audio editing application. It allows users to import audio files, like music and raw podcast recordings, and edit them in your browser. 
