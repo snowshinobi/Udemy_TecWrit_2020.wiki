@@ -1,1 +1,1 @@
-This wiki will teach you how to edit podcast episodes using Beautiful Audio Editor (BAE).
+This wiki will teach you how to edit podcast episodes using [Beautiful Audio Editor](https://www.dropbox.com/s/si5npklutr7xid4/Screen%20Shot%202021-06-17%20at%209.41.54%20PM.png?dl=0) (BAE).
