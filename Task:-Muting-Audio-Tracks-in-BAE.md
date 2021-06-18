@@ -6,4 +6,4 @@ This document teaches you how to mute audio tracks.
 ![](https://user-images.githubusercontent.com/16858208/119240126-d65f1a00-bb1b-11eb-9bfb-160614d876bf.png)
 
 ## Result
-Audio track(s) will now be muted. 
+Audio track(s) will now be muted.
