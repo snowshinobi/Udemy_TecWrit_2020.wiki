@@ -6,7 +6,9 @@ This document shows you how to record new audio directly in BAE to supplement yo
 
 ## Steps
 1. To start the recording, click the record button in the black bar at the bottom of the BAE screen.
+
 ![](https://user-images.githubusercontent.com/16858208/119240026-31444180-bb1b-11eb-90f1-cb64d8c7edb2.png)
+
 2. Click the Record button again to end the recording.
 
 ## Result
